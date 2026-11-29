@@ -116,6 +116,14 @@ deactivate
 
 ## 3. Usage
 
+### Windows Firewall Configuration
+
+To allow LAN Chat to communicate with other devices on the local network, run PowerShell as Administrator and execute:
+
+```powershell
+New-NetFirewallRule -DisplayName "Allow Python LAN Chat" -Direction Inbound -Program (Get-Command python).Source -Action Allow -Profile Private
+```
+
 ### Start the application
 
 Open a terminal and run:
