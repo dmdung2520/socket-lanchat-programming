@@ -1,5 +1,5 @@
 """
-tests/test_milestone3.py – Kiểm tra toàn diện Milestone 3 (TC-3.01 -> TC-3.13)
+tests/test_chat.py – Kiểm tra toàn diện tính năng chat (TC-3.01 -> TC-3.13)
 
 Chạy: python3 -m unittest tests/test_milestone3.py
 """
@@ -12,7 +12,7 @@ import time
 import unittest
 from unittest import mock
 
-sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 import chat
 import discovery

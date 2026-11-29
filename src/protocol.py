@@ -1,5 +1,5 @@
 """
-protocol.py – TCP framing layer (Milestone 4)
+protocol.py – TCP framing layer 
 
 Định dạng frame:
     HI|<name>|                          gói đầu tiên sau khi kết nối

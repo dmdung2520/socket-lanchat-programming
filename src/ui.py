@@ -1,12 +1,11 @@
 """
-ui.py – Giao diện terminal không bị vỡ dòng (Milestone 3–4)
+ui.py – Giao diện terminal không bị vỡ dòng 
 
 Hàm print_above(text):
   In một dòng thông báo ngay TRÊN dòng đang gõ,
   nhờ prompt_toolkit's patch_stdout.
 
 Một khóa (lock) bảo vệ việc in màn hình để nhiều thread không bao giờ in cùng lúc.
-Nếu prompt_toolkit không có (môi trường tối giản), dùng fallback đơn giản.
 """
 
 import sys

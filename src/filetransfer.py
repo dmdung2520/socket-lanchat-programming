@@ -1,5 +1,5 @@
 """
-filetransfer.py – Truyền file qua TCP (Milestone 4)
+filetransfer.py – Truyền file qua TCP 
 
 Đặc tả kỹ thuật:
   - Mỗi lần gửi file mở MỘT KẾT NỐI TCP RIÊNG (không trộn với luồng chat)

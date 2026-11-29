@@ -1,5 +1,5 @@
 """
-discovery.py – Peer Discovery qua UDP broadcast (Milestone 2–4)
+discovery.py – Peer Discovery qua UDP broadcast
 
 Giao thức: HELLO|<name>|<tcp_port>|<status>  trên UDP port 9999
   - Broadcaster gửi mỗi 3 giây
